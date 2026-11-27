@@ -2,6 +2,8 @@
 
 **Created by Tanisa Naskar**
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A small REST API for managing student records, built with FastAPI, SQLModel, and SQLite. The API provides create, list, read, replace, partial update, and delete operations.
 
 ## Requirements
@@ -44,3 +46,7 @@ Student names and courses must contain 1–100 characters. Ages must be between 
   "course": "Computer Science"
 }
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
